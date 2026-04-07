@@ -1,0 +1,28 @@
+{
+  "config_version": "v1",
+  "target_name": "sample_target",
+  "base_url": "http://localhost:3000",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "selectors": {
+    "question_input": "[data-testid='question-input']",
+    "submit_button": "[data-testid='submit-button']",
+    "answer_container": "[data-testid='answer-container']"
+  },
+  "wait_rules": {
+    "target_ready": {
+      "type": "selector_visible",
+      "selector_key": "question_input",
+      "timeout_ms": 30000
+    }
+  },
+  "completion_rules": {
+    "answer_completed": {
+      "type": "selector_visible",
+      "selector_key": "answer_container",
+      "timeout_ms": 30000
+    }
+  }
+}

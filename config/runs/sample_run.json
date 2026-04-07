@@ -1,0 +1,13 @@
+{
+  "config_version": "v1",
+  "run_name": "sample_run",
+  "target_name": "sample_target",
+  "flow_name": "sample_flow",
+  "input_text": "What does this product do?",
+  "narration_text": "This demo shows a simple question and answer flow in the product.",
+  "media_profile": "default",
+  "final_video_name": "demo.mp4",
+  "trim_rules": {
+    "shorten_waits": true
+  }
+}

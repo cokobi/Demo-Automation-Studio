@@ -1,0 +1,35 @@
+{
+  "config_version": "v1",
+  "profiles": {
+    "default": {
+      "video": {
+        "resolution": "1920x1080",
+        "codec": "libx264",
+        "fps": 30,
+        "crf": 23,
+        "preset": "medium"
+      },
+      "gif": {
+        "resolution": "1280:-1",
+        "fps": 12,
+        "max_duration_sec": 10,
+        "palette_mode": "generate"
+      }
+    },
+    "linkedin": {
+      "video": {
+        "resolution": "1920x1080",
+        "codec": "libx264",
+        "fps": 30,
+        "crf": 24,
+        "preset": "medium"
+      },
+      "gif": {
+        "resolution": "960:-1",
+        "fps": 10,
+        "max_duration_sec": 8,
+        "palette_mode": "generate"
+      }
+    }
+  }
+}

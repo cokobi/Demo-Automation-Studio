@@ -1,0 +1,22 @@
+{
+  "config_version": "v1",
+  "defaults": {
+    "browser": "chromium",
+    "headless": true,
+    "timeout_ms": 30000,
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    }
+  },
+  "features": {
+    "screenshots": true,
+    "raw_video": true,
+    "narration": true,
+    "editing": true,
+    "gif": true
+  },
+  "paths": {
+    "output_root": "outputs"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "config_version": "v1",
+  "flow_name": "sample_flow",
+  "steps": [
+    {
+      "action": "navigate",
+      "url": "{{ target.base_url }}"
+    },
+    {
+      "action": "checkpoint",
+      "name": "page_loaded"
+    },
+    {
+      "action": "wait_for",
+      "condition": "selector_visible",
+      "selector_key": "question_input",
+      "timeout_ms": 30000
+    },
+    {
+      "action": "checkpoint",
+      "name": "target_ready"
+    },
+    {
+      "action": "fill",
+      "selector_key": "question_input",
+      "value": "{{ run.input_text }}"
+    },
+    {
+      "action": "checkpoint",
+      "name": "question_filled"
+    },
+    {
+      "action": "click",
+      "selector_key": "submit_button"
+    },
+    {
+      "action": "checkpoint",
+      "name": "submit_clicked"
+    },
+    {
+      "action": "wait_for",
+      "condition": "selector_visible",
+      "selector_key": "answer_container",
+      "timeout_ms": 30000
+    },
+    {
+      "action": "checkpoint",
+      "name": "answer_visible"
+    }
+  ]
+}
